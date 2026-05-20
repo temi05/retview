@@ -29,7 +29,7 @@ void main() async {
     minimumSize: Size(900, 600),
     size: Size(1200, 800),
     center: true,
-    title: 'ИП Атаева Н.Х',
+    title: 'ИП Атаева Н.Х.',
   );
   await windowManager.waitUntilReadyToShow(windowOptions, () async {
     await windowManager.show();
@@ -50,7 +50,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'ИП Атаева Н.Х',
+      title: 'ИП Атаева Н.Х.',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.darkTheme,
       localizationsDelegates: const [
